@@ -1,0 +1,27 @@
+/*
+ * Course: CS215-007
+ * Project: CAd -> USD Exchange
+ * Purpose: Write a program to exchange CAD to USD
+ * Author: Christopher Galdamez
+ */
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+int main()
+{
+//Initial Display
+cout << "*****Convert CAD to USD service of CS215 Bank*****"<< endl;
+cout << "CAD to USD exchange rates today: 1 CAD --> 0.72 USD"<< endl;
+//Conversion
+double cad_money = 0;
+cout << "Please enter the amount of Canadian Dollars you want to exchange: C$ ";
+
+cin >> cad_money;
+
+double usd_exchange = cad_money * .72;
+cout << fixed << setprecision(2);
+cout << "The exchange for C$" << cad_money 
+<< " --> $ " << usd_exchange << " :" << endl;
+return 0;
+}
